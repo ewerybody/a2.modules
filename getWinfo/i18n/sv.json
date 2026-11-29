@@ -1,9 +1,9 @@
 {
-    "cancel":"",
-    "click_to_show":"",
-    "copy_ctrl_info":"",
-    "explore_cmd_line":"",
-    "explore_path":"",
-    "no_ctrl":"",
-    "no_data":""
+    "cancel":"Avbryt",
+    "click_to_show":"klicka för att visa",
+    "copy_ctrl_info":"Kopiera all kontrollinformation",
+    "explore_cmd_line":"Utforska till kommandoradsökväg",
+    "explore_path":"Utforska till sökväg",
+    "no_ctrl":"Inga kontroller här",
+    "no_data":"- Ingen Data! -"
 }
